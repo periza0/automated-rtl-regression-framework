@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rtl-regress"
+version = "0.1.0"
+description = "A small Python RTL regression framework for Icarus Verilog testbenches."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+  { name = "RTL Regression Framework" }
+]
+license = { text = "MIT" }
+keywords = ["rtl", "verilog", "icarus", "regression", "verification"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Software Development :: Testing",
+]
+
+[project.scripts]
+rtl-regress = "rtl_regress.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+

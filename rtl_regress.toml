@@ -1,0 +1,19 @@
+[project]
+name = "automated-rtl-regression-framework"
+
+[paths]
+rtl = ["rtl"]
+testbenches = ["tb"]
+include = []
+output = "build/regression"
+
+[discovery]
+patterns = ["*_tb.v", "tb_*.v"]
+exclude = []
+
+[simulation]
+timescale = "1ns/1ps"
+timeout_seconds = 20
+extra_iverilog_args = []
+extra_vvp_args = []
+
